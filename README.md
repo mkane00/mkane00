@@ -15,6 +15,7 @@ I am a Data Analyst with 9 years of experience in healthcare operations. I use P
 |--------|------|------|
 | [Healthcare Operations Intelligence](https://github.com/mkane00/healthcare-operations-intelligence) | SQL, Tableau | Patient flow analysis, wait time optimization, staffing alignment, and healthcare operational performance analytics |
 | [PaySim Fraud Risk Analysis](https://github.com/mkane00/paysim-fraud-risk-analysis) | Python, Tableau | Fraud detection, risk signal engineering, and transaction monitoring |
+| [Customer Retention & Revenue Analytics](https://github.com/mkane00/customer-retention-revenue-analytics) *(In Progress)* | Python, SQL & Power BI (planned) | End-to-end data transformation, data quality validation, revenue analytics, RFM segmentation, and customer retention analysis. |
 | [Healthcare Staffing Demand](https://github.com/mkane00/public-health-staffing-analysis) | Excel, Tableau | Workforce planning and public health insights |
 | [Denver Airbnb Analysis](https://github.com/mkane00/denver-airbnb-analysis) | Python, Tableau | Pricing optimization, demand trends, and neighborhood insights |
 | [Instacart Basket Analysis](https://github.com/mkane00/instacart-basket-analysis) | Python (Pandas) | Customer segmentation and purchasing behavior analysis |
